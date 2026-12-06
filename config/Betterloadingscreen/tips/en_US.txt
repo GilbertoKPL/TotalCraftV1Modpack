@@ -1,0 +1,182 @@
+#Tips for the loading screen
+#TotalCraft / TTC adaptation for Minecraft 1.5.2
+#Based on the current modpack log and cleaned from GTNH-only mechanics
+#Maximal characters for a tip: 77 (more can go out of the screen)
+#The line below, including the '#', is 77 characters
+#Adventurer's backpack? Did you mean crafting grid, bed and fluid tank?
+#
+Welcome to TotalCraft: where Minecraft 1.5.2 refuses to retire!
+143 mods loaded. The old engine still breathes.
+Use NEI. If the recipe is missing, the suffering just started.
+It's NEI, not JEI. This is 1.5.2, respect your elders.
+Press A over an item in NEI to bookmark it.
+Press R in NEI for recipes, U for usages.
+Press F7 to see where mobs can spawn.
+Press F9 to see chunk borders.
+Use VoxelMap to mark your base before you become the lost player.
+Inventory Tweaks sorts chests before your brain sorts itself.
+Mouse Tweaks saves your wrist during long crafting sessions.
+TabbyChat helps when chat becomes a player-made DDoS.
+AutoReconnect exists because the internet loves drama.
+Gammabright is not x-ray. It is just less suffering.
+Damage Indicators tells you when running is the correct strategy.
+MAtmos makes the world sound alive. Creepers still sound like panic.
+Total Chromatic Tooltips makes items shiny. Very important science.
+TotalFine is doing forbidden 1.5.2 magic behind the scenes.
+BetterCrashes tries to make crashes less cursed.
+Better Loading Screen is why you are reading this right now.
+TreeCapitator is great. Replant, or the Lorax joins TTC staff.
+TTC Sprint: run now, ask questions after the zombie horde.
+Use Schematica for builds. Think before pasting near spawn.
+CraftPresence tells Discord you are lost in TotalCraft.
+WAILA Harvestability helps avoid mining sadness.
+Overloaded Armor Bar prevents armor soup on your HUD.
+IC2 1.116.364-lf is alive here. Treat EU with respect.
+Too much EU in the wrong machine turns engineering into fireworks.
+Insulate your cables unless you enjoy spicy floors.
+Keep wrenches away from muscle memory.
+Rubber trees are not decorations. You will need them.
+Don't break rubber trees without a treetap plan.
+A charged jetpack is freedom. An empty jetpack is a gravestone.
+ChargePads charge gear, not your emotional damage.
+GraviSuite armor is not cheap, but neither is dignity.
+Nuclear reactors are calculators with explosions attached.
+Use Nuclear Control before your reactor becomes server lore.
+Advanced Solar Panels love sunlight. The void is not sunlight.
+TotalPanels are TTC engineering: shiny, expensive, worth it.
+Quantum Matter Generators are not early-game toys.
+Dragon Matter Generators exist because normal power was too normal.
+Dark Silicon Generators prefer the Moon. Don't ask, just charge.
+Applied Energistics rv15-beta1: organize early, or cry later.
+ME networks do not fix bad planning. They store it neatly.
+Export buses can be powerful. TPS is also a resource.
+If AE feels cursed, check channels? Wait, this is AE1. Relax.
+Extra Cells is here. More cells, more ways to lose one item.
+Thermal Expansion ducts are useful. Loops are less useful.
+If energy loops lag the base, the duct is now the final boss.
+BuildCraft pipes still remember 2013. Respect the classics.
+Don't let quarry chunks eat your TPS for breakfast.
+ChickenChunks keeps chunks loaded. Use it like it costs TPS.
+Power Converters bridge systems, and sometimes bridge mistakes.
+Mekanism 5 is here. Universal cables still deserve planning.
+MineFactory Reloaded automates farms and bad decisions.
+A Harvester without a plan becomes a deforestation machine.
+Auto-Spawners are fun until someone invents a lag factory.
+Tinkers' Construct: make a good tool before mining the planet.
+Tinkers' Smeltery is hot. Lava safety is not optional.
+Oreberries are tiny ores with big attitude.
+ProjectRed wiring is powerful. Label things before future-you curses.
+Red alloy wire fixes problems and creates three new ones.
+Thaumcraft 3: research first, poke eldritch things later.
+Warp is not a trophy. Stop collecting side effects.
+Nodes are magical batteries. Don't break them like a caveman.
+Twilight Forest portals come with lightning. Fashionably dramatic.
+The Twilight Forest is pretty. The bosses disagree.
+Atum is not a beach vacation. Bring supplies.
+Draconic Evolution backport: yes, dragons entered 1.5.2.
+Draconic gear is endgame. Your cobblestone hut is not ready.
+OpenBlocks elevators save stairs and knees.
+OpenBlocks graves are nice, but not dying is nicer.
+Extra Utilities has useful toys. Transfer nodes are hungry.
+Angel Blocks are not excuses to build ugly floating cobble.
+PortalGun physics: hilarious until your base becomes a portal lab.
+GraviGun: move blocks responsibly. Or don't. TTC will know.
+Hats are cosmetic. Style is mandatory.
+HatStand exists so your hat collection can judge you.
+Custom NPCs can make quests, shops, and suspicious villagers.
+BiblioCraft makes bases look less like machinery warehouses.
+Carpenter's Blocks turn boxes into architecture.
+Chisel: one block, many ways to delay finishing your base.
+Iron Chests: because one double chest was never enough.
+EnderStorage saves trips. Color codes save friendships.
+Better Furnaces smelt faster than your early-game patience.
+Enchanting Plus lets you choose. RNGesus is on break.
+Cosmetic Armor keeps fashion and stats from fighting.
+Hexxit Gear is old-school stylish and occasionally unfair.
+LegendGear makes adventure feel like a side quest with loot.
+Dungeons are loot boxes with mobs guarding them.
+Primitive Mobs are not primitive when you are unprepared.
+Mo' Zombies means more problems wearing zombie faces.
+Damage numbers are a hint. Big numbers mean leave.
+Voice Chat is installed. Use wisely; hot mics are eternal.
+Mobs Info helps you know drops before starting a massacre.
+Crate Utilities: crates are for loot, not for hiding your mess.
+Total Titles makes achievements feel like a flex.
+TTCCORE keeps the TTC magic glued together.
+Total Utilities patches things so old Minecraft keeps behaving.
+If something got fixed, there is probably an ASM patch somewhere.
+If something broke, there is also probably an ASM patch somewhere.
+MineTweaker changes recipes. NEI is your source of truth.
+MTRM helps recipes behave. Usually.
+Config files are powerful. Backups are more powerful.
+Make backups before changing configs. Future-you says thanks.
+Never test dangerous machines inside your wooden starter base.
+Water near machines: sometimes useful, sometimes expensive.
+If a machine catches fire, stop admiring it and move.
+Don't feed your machines after midnight.
+Microcrafting is love. Microcrafting is pain. TTC is both.
+RNGesus hates everyone equally.
+If it is too easy, you probably missed a recipe step.
+If it is too hard, you probably missed NEI.
+The best tool is the one you remembered to charge.
+The second-best tool is a backup pickaxe.
+Never carry all your valuables into a new dimension.
+Never trust a chunk border with complicated machines.
+Build multiblocks inside one chunk when possible.
+Lag is a boss. It drops nothing.
+20 TPS is normal. 5 TPS is a cry for help.
+Use BechillTPS and TickProfiler when the server starts crying.
+If your base needs a profiler, congratulations, it became sentient.
+Chunk loaders are promises. Keep only the promises you need.
+Quarries love chunk loaders. Servers love moderation.
+Don't leave item loops running while you sleep.
+Void pipes are cheaper than explaining an item flood.
+Item ducts and pipes are not trash cans unless configured.
+If items bounce forever, so will your TPS.
+A clean base is faster to debug.
+A spaghetti base is still a base, but now it has lore.
+Label cables before they become archaeology.
+One day you will thank yourself for using signs.
+SignLink can turn signs into actual information. Fancy!
+Holograms are great for flexing information near spawn.
+Custom Main Menu means TTC greets you before the mobs do.
+LumySkinPatch keeps old versions looking less cursed.
+The 1.5.2 grind is real. The nostalgia is stronger.
+TTC: where legacy mods get one more chance.
+A Era do Futuro starts with punching a tree. Again.
+Do not underestimate vanilla coal. Early game is humble.
+Your first base will be ugly. Your second one will be bigger ugly.
+Server staff can see more than you think. Be nice.
+Found a bug? Report it with logs, not just 'deu ruim'.
+Logs help. Screenshots help. 'Bugou tudo' helps less.
+If Codex touched the code, test twice. If Ythan touched it, test thrice.
+There is no GTNH here. Only TTC suffering, Brazilian edition.
+GT stands for? Not here. TTC means Tiers, TPS and Cursed fixes.
+Not by Vazkii. Probably by someone with sleep debt.
+All you had to do was follow the damn recipe, CJ!
+sqrt(-1) loves you!
+Cables are | || || |_ y
+The furnace watched you craft a better furnace and felt replaced.
+Do not poke ancient 1.5.2 code unless you brought coffee.
+Forge 7.8.1.738 still wakes up every day to fight.
+Java 8 runs the pack. Java 17 can stay outside this fight.
+Technic users: give the pack RAM, but don't feed it the whole PC.
+If the loading freezes, it may just be reading these jokes.
+Welcome back. Your machines missed you. Your power grid did not.
+The base is never finished. It is only temporarily less embarrassing.
+If you hear an explosion, check the reactor, then your friends.
+Server economy tip: hoard less, sell more, lag less.
+If you found a dupe, report it before it reports you.
+If the admin says 'hmm', hide the lag machine.
+TTC motto: fix one bug, unlock three side quests.
+Need help? Bring logs. The crystal ball mod is not installed.
+Don't build your entire base in one chunk. The chunk has feelings.
+One cable loop can ruin one evening. Ask any server admin.
+Machines do not forgive wrong voltage. Neither does the economy.
+Your ME system is not a trash can. It just pretends very well.
+Twilight bosses don't care about your starter armor.
+Thaumcraft research is homework, but with magic side effects.
+ProjectRed logic is beautiful until you return after two weeks.
+Portal guns are fun. Portal accidents are also fun, for others.
+Never AFK near unknown machines built by friends.
+Old mods, new fixes, same Minecraft addiction.

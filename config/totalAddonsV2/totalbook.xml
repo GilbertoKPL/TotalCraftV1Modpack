@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<totalbook>
+  <category id="advsolar" title="Advanced Solar Panels" modid="AdvancedSolarPanel" description="Geracao solar avancada.">
+    <entry title="O inicio dos painéis" imageUrl="https://prnt.sc/wOsTUSgvIm4r">Iniciando a éra dos painéis solares com o Advanced Solar Panel, ele é o primeiro painel hybrido a ser criado, dando a capacidade de gerar energia até mesmo anoite!</entry>
+    <entry title="Melhorias de painéis" imageUrl="https://prnt.sc/VInOOwVo0vne">Existem upgrades para os painéis solares para melhorar suas geraões de energia entre outros detalhes, pesquise por modules no NEI para encontrar o que mais for atratívo para seu uso!</entry>
+  </category>
+  <category id="ae" title="Applied Energistics" modid="AppliedEnergistics" description="Rede de armazenamento ME.">
+    <entry title="Primeiro setup" imageUrl="https://prnt.sc/IEfBW8ytNJ7v">Controller, Drive, Terminal e energia para começar a guardar seus itens.</entry>
+  </category>
+  <category id="atum" title="Atum" modid="Atum" description="Dimensao com recursos e desafios proprios.">
+    <entry title="Exploracao">Dimensão dos deuses das areias, aqui você terá de desvendar os mistérios do deserto mais impiedoso que já existiu!</entry>
+    <entry title="Set de batalha">É melhor que você venha preparado para este deserto, aqui há muitos monstros esquecidos pelo tempo!
+Os faraós são muito fortes caso você esteja despreparado...</entry>
+  </category>
+  <category id="betterfurnaces" title="Better Furnaces" modid="BetterFurnaces" description="Fornalhas aprimoradas por tier.">
+    <entry title="Fornalhas iniciais">Essas fornalhas vão te ajudar a avançar muito mais rápido se você tiver pouca energia para fornalha elétrica.
+consumo baixo e alto rendimento!</entry>
+  </category>
+  <category id="draconic" title="Draconic Evolution" modid="DraconicEvolution" description="Late game de energia e combate.">
+    <entry title="Late game">Planeje infraestrutura de energia antes dos crafts finais.</entry>
+  </category>
+  <category id="ic2" title="IndustrialCraft 2" modid="IC2" description="Progressao base de energia e maquinas do servidor.">
+    <entry title="Rota inicial">Macerator, Generator, BatBox, Electric Furnace. Depois avance para MFE e MFSU.</entry>
+    <entry title="Dica de energia">Evite perda em cabos longos. Use transformador correto por tier.</entry>
+  </category>
+  <category id="ironchest" title="Iron Chests" modid="IronChest" description="Armazenamento escalavel.">
+    <entry title="Organizacao">Suba tiers de baus para manter base limpa e eficiente.</entry>
+  </category>
+  <category id="mfr" title="MineFactory Reloaded" modid="MineFactoryReloaded" description="Automacao pesada de fazenda e processamento.">
+    <entry title="Fazenda automatica">Planter + Harvester com energia estavel garante producao continua.</entry>
+  </category>
+  <category id="openblocks" title="OpenBlocks" modid="OpenBlocks" description="Blocos utilitarios e mecanicas extras.">
+    <entry title="Utilitarios">Aproveite blocos de suporte para reduzir manutencao manual.</entry>
+  </category>
+  <category id="powerconverters" title="Power Converters" modid="PowerConverters" description="Conversao entre sistemas de energia.">
+    <entry title="Interoperabilidade">Padronize um sistema principal e converta apenas nos pontos de fronteira.</entry>
+  </category>
+  <category id="projectred" title="Project Red" modid="ProjectRed" description="Logica, cabos e automacao redstone avancada.">
+    <entry title="Logica">Use controle por sinais para sincronizar maquinas em lotes.</entry>
+  </category>
+  <category id="qol" title="Qualidade de Vida" modid="inventorytweaks" description="Mods utilitarios de cliente e UX.">
+    <entry title="Cliente">InventoryTweaks, MouseTweaks, Minimap, AutoReconnect, StatusEffectHUD e outros.</entry>
+  </category>
+  <category id="nova_categoria" title="Teste" modid="Diversos?">
+    <entry title="Novo Topico">Conteudo do topico...</entry>
+  </category>
+  <category id="thaumcraft" title="Thaumcraft Pesquisas" modid="Thaumcraft" type="thaum_research" description="Arvore de pesquisas e aspectos do Thaumcraft.">
+  </category>
+  <category id="thermalexpansion" title="Thermal Expansion" modid="ThermalExpansion" description="Processamento termico e automacao.">
+    <entry title="Basico">Pulverizer + Redstone Furnace acelera quase toda a cadeia de recursos.</entry>
+  </category>
+  <category id="tconstruct" title="Tinkers Construct" modid="TConstruct" description="Ferramentas modulares e upgrades.">
+    <entry title="Ferramentas">Priorize modifiers de velocidade e durabilidade para mineracao continua.</entry>
+  </category>
+  <category id="totalsuite" title="TotalCraft Suite" modid="TotalCraft Addons" description="Conteudo custom TotalCraft.">
+    <entry title="Pacote">Inclui TotalAddonsV2, TotalPanels, TotalUtilities, TTCCORE e outros modulos custom.</entry>
+  </category>
+  <category id="totalpanels" title="TotalPanels" modid="TotalPanels" description="Maquinas custom do servidor.">
+    <entry title="Linha principal">Siga a cadeia de geradores e processadores por tiers para desbloquear automacao completa.</entry>
+  </category>
+  <category id="twilight" title="Twilight Forest" modid="TwilightForest" description="Progressao de bosses e dimensao.">
+    <entry title="Ordem de boss">Siga a ordem natural da dimensao para liberar novas areas.</entry>
+  </category>
+  <category id="fragmentos" title="Fragmentos de Progressao" modid="TotalCraft Addons" description="Guia das infusoes que conectam os mods da TotalCraft.">
+    <entry title="Como fabricar">Use o Infusion Altar do Thaumcraft 3. Cada fragmento tem nove ingredientes e custa 1000 vis. Consulte o NEI para a receita exata.</entry>
+    <entry title="Blood Magic">Evolua seu altar, produza orbes Magician, Master e Archmage, sigilos, materiais demonicos e equipamentos vinculados.</entry>
+    <entry title="Botania">Gere e distribua mana; crie runas no Rune Altar; produza Mana Pearl, Mana Diamond e Mana Tablet.</entry>
+    <entry title="Aether II">Conquiste dungeons Bronze e encontre seus equipamentos exclusivos.</entry>
+    <entry title="Ars Magica 2">Enfrente Guardioes elementais e reuna nove artefatos distintos.</entry>
+    <entry title="Draconic Evolution">Progrida de Draconic Core a Chaotic Core e Dragon Heart.</entry>
+    <entry title="Galacticraft">Produza equipamentos de oxigenio, componentes de foguete e esquemas espaciais.</entry>
+    <entry title="Applied Energistics 1">Monte uma rede ME, armazenamento 64k, autocrafting, wireless e infraestrutura quantica.</entry>
+    <entry title="Fragmento Supremo">Combine Blood Magic, Botania, Aether, Ars Magica, Draconic, Galacticraft, AE1, Thaumcraft e IC2.</entry>
+    <entry title="Pesquisa">Cada fragmento precisa da pesquisa correspondente no Thaumonomicon, perto dos fragmentos antigos (abaixo do Crystal Cluster). O Fragmento Supremo so aparece depois das pesquisas dos nove fragmentos que ele consome.</entry>
+  </category>
+
+</totalbook>

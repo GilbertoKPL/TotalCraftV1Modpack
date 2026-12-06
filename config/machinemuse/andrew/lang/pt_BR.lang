@@ -1,0 +1,27 @@
+Made by users: Andrew2448
+Last edited on 6/25/13 8:51PM EST
+
+item.powerArmorComponent.componentSolarPanel.name = Painel Solar
+item.powerArmorComponent.componentMagnet.name = Ima
+item.powerArmorComponent.componentComputerChip.name = Chip de Computador
+
+module.portableCraftingTable.name = Montadora Portatil
+module.kineticGenerator.name = Gerador Cinetico
+module.solarGenerator.name = Gerador Solar
+module.thermalGenerator.name = Gerador Termico
+module.autoFeeder.name = Alimentador Automatico
+module.magnet.name = Ima
+module.oreScanner.name = Scanner de Minerios
+module.leafBlower.name = Soprador de Folhas
+module.mobRepulsor.name = Repulsor de Mobs
+module.flintAndSteel.name = Pederneira e Aco
+module.clock.name = Relogio
+module.compass.name = Bussola
+module.lightningSummoner.name = Invocador de Raios
+module.waterTank.name = Tanque de Agua
+module.euReader.name = Leitor de EU
+module.treetap.name = Torneira de Arvores
+module.teMultimeter.name = Multimetro de TE
+module.torchPlacer.name = Colocador de Tochas
+module.appengWireless.name = Terminal Sem Fio da AppEng
+module.bucket.name = Balde

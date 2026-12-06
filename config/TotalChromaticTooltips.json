@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "blockHelper": true,
+  "styles": {
+    "default": { "accentA": "#00E5FF", "accentB": "#FF00FF", "backgroundTop": "0xE0101028", "backgroundBottom": "0xF0080818", "glowAlpha": 56, "glowSize": 4, "speed": 400, "innerAccent": true },
+    "common": { "accentA": "#BFC7D5", "accentB": "#6F7888", "backgroundTop": "0xD0101016", "backgroundBottom": "0xED07070C", "glowAlpha": 28, "glowSize": 3, "speed": 520, "innerAccent": false },
+    "uncommon": { "accentA": "#36FF6B", "accentB": "#0CA85C", "backgroundTop": "0xD00A1D12", "backgroundBottom": "0xEC05120B", "glowAlpha": 50, "glowSize": 4, "speed": 430, "innerAccent": true },
+    "rare": { "accentA": "#00E5FF", "accentB": "#326BFF", "backgroundTop": "0xE0101028", "backgroundBottom": "0xF0080818", "glowAlpha": 64, "glowSize": 5, "speed": 360, "innerAccent": true },
+    "epic": { "accentA": "#FF3CFF", "accentB": "#FFD447", "backgroundTop": "0xE0170828", "backgroundBottom": "0xF00A0618", "glowAlpha": 86, "glowSize": 6, "speed": 300, "innerAccent": true },
+    "gold": { "accentA": "#FFD447", "accentB": "#FF7A1A", "backgroundTop": "0xE0221808", "backgroundBottom": "0xF0120A04", "glowAlpha": 72, "glowSize": 5, "speed": 340, "innerAccent": true }
+  },
+  "rules": []
+}

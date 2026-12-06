@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "atlas": "glyphs.png",
+  "glyphs": [
+    {"codepoint": "E000", "x": 0, "y": 0, "width": 36, "height": 9},
+    {"codepoint": "E001", "x": 36, "y": 0, "width": 36, "height": 9},
+    {"codepoint": "E002", "x": 72, "y": 0, "width": 60, "height": 9},
+    {"codepoint": "E003", "x": 132, "y": 0, "width": 42, "height": 9},
+    {"codepoint": "E00A", "x": 174, "y": 0, "width": 27, "height": 9}
+  ]
+}

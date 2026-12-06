@@ -1,0 +1,487 @@
+{
+  "_schemaVersion": 7,
+  "_lastMCVersionId": 61,
+  "generalSettings": {
+    "detectATLauncherInstance": true,
+    "detectCurseManifest": true,
+    "detectMultiMCManifest": true,
+    "detectMCUpdaterInstance": true,
+    "detectTechnicPack": true,
+    "detectModrinthPack": true,
+    "detectBiomeData": true,
+    "detectDimensionData": true,
+    "detectWorldData": true,
+    "clientId": "808206208942735390",
+    "defaultIcon": "totalcraft",
+    "enableJoinRequests": false,
+    "preferredClientLevel": 3,
+    "resetTimeOnInit": true,
+    "autoRegister": true
+  },
+  "biomeSettings": {
+    "fallbackBiomeIcon": "overworld",
+    "biomeData": {
+      "default": {
+        "textOverride": "🌲 Bioma: {biome.name}",
+        "iconOverride": "{biome.icon}",
+        "data": {
+          "enabled": true,
+          "useAsMain": true,
+          "isInstance": false,
+          "activityType": 0,
+          "partyPrivacy": 1,
+          "details": "💬 {menu.message}{server.message}",
+          "gameState": "👤 {custom.player_info_out} | Explorando {custom.biome}",
+          "largeImageKey": "{biome.icon}",
+          "largeImageText": "🌳 {custom.pack} | {custom.mods}",
+          "smallImageKey": "totalcraft",
+          "smallImageText": "⚙ Versão: {general.version} | 📦 {general.mods} mod(s)",
+          "startTimestamp": "{data.general.time}",
+          "endTimestamp": "",
+          "buttons": {
+            "0": {
+              "label": "🌐 Acesse o Site",
+              "url": "https://loja.redetotalcraft.com/"
+            },
+            "1": {
+              "label": "💜 Entre no Discord",
+              "url": "https://discord.gg/8frSM4m"
+            }
+          }
+        }
+      }
+    }
+  },
+  "dimensionSettings": {
+    "fallbackDimensionIcon": "{dimension.icon}",
+    "dimensionData": {
+      "default": {
+        "textOverride": "🌎 Mundo: {dimension.name}",
+        "iconOverride": "overworld",
+        "data": {
+          "enabled": true,
+          "useAsMain": true,
+          "isInstance": false,
+          "activityType": 0,
+          "partyPrivacy": 1,
+          "details": "💬 {menu.message}{server.message}",
+          "gameState": "👤 {custom.player_info_out} | Explorando {custom.dimension}",
+          "largeImageKey": "{dimension.icon}",
+          "largeImageText": "🚀 Explorando {custom.dimension}",
+          "smallImageKey": "totalcraft",
+          "smallImageText": "⚙ Versão: {general.version} | 📦 {general.mods} mod(s)",
+          "startTimestamp": "{data.general.time}",
+          "endTimestamp": "",
+          "buttons": {
+            "0": {
+              "label": "🌐 Acesse o Site",
+              "url": "https://loja.redetotalcraft.com/"
+            },
+            "1": {
+              "label": "💜 Entre no Discord",
+              "url": "https://discord.gg/8frSM4m"
+            }
+          }
+        }
+      },
+      "limbo_world": {
+        "textOverride": "🌎 Mundo: {dimension.name}",
+        "iconOverride": "limbo_world",
+        "data": {
+          "enabled": true,
+          "useAsMain": true,
+          "isInstance": false,
+          "activityType": 0,
+          "partyPrivacy": 1,
+          "details": "💬 {menu.message}{server.message}",
+          "gameState": "👤 {custom.player_info_out} | Explorando {custom.dimension}",
+          "largeImageKey": "{dimension.icon}",
+          "largeImageText": "🚀 Explorando {custom.dimension}",
+          "smallImageKey": "totalcraft",
+          "smallImageText": "⚙ Versão: {general.version} | 📦 {general.mods} mod(s)",
+          "startTimestamp": "{data.general.time}",
+          "endTimestamp": "",
+          "buttons": {
+            "0": {
+              "label": "🌐 Acesse o Site",
+              "url": "https://loja.redetotalcraft.com/"
+            },
+            "1": {
+              "label": "💜 Entre no Discord",
+              "url": "https://discord.gg/8frSM4m"
+            }
+          }
+        }
+      },
+      "the_nether": {
+        "textOverride": "🌎 Mundo: {dimension.name}",
+        "iconOverride": "the_nether",
+        "data": {
+          "enabled": true,
+          "useAsMain": true,
+          "isInstance": false,
+          "activityType": 0,
+          "partyPrivacy": 1,
+          "details": "💬 {menu.message}{server.message}",
+          "gameState": "👤 {custom.player_info_out} | Explorando {custom.dimension}",
+          "largeImageKey": "{dimension.icon}",
+          "largeImageText": "🚀 Explorando {custom.dimension}",
+          "smallImageKey": "totalcraft",
+          "smallImageText": "⚙ Versão: {general.version} | 📦 {general.mods} mod(s)",
+          "startTimestamp": "{data.general.time}",
+          "endTimestamp": "",
+          "buttons": {
+            "0": {
+              "label": "🌐 Acesse o Site",
+              "url": "https://loja.redetotalcraft.com/"
+            },
+            "1": {
+              "label": "💜 Entre no Discord",
+              "url": "https://discord.gg/8frSM4m"
+            }
+          }
+        }
+      },
+      "atum": {
+        "textOverride": "🌎 Mundo: {dimension.name}",
+        "iconOverride": "atum",
+        "data": {
+          "enabled": true,
+          "useAsMain": true,
+          "isInstance": false,
+          "activityType": 0,
+          "partyPrivacy": 1,
+          "details": "💬 {menu.message}{server.message}",
+          "gameState": "👤 {custom.player_info_out} | Explorando {custom.dimension}",
+          "largeImageKey": "{dimension.icon}",
+          "largeImageText": "🚀 Explorando {custom.dimension}",
+          "smallImageKey": "totalcraft",
+          "smallImageText": "⚙ Versão: {general.version} | 📦 {general.mods} mod(s)",
+          "startTimestamp": "{data.general.time}",
+          "endTimestamp": "",
+          "buttons": {
+            "0": {
+              "label": "🌐 Acesse o Site",
+              "url": "https://loja.redetotalcraft.com/"
+            },
+            "1": {
+              "label": "💜 Entre no Discord",
+              "url": "https://discord.gg/8frSM4m"
+            }
+          }
+        }
+      },
+      "overworld": {
+        "textOverride": "🌎 Mundo: {dimension.name}",
+        "iconOverride": "overworld",
+        "data": {
+          "enabled": true,
+          "useAsMain": true,
+          "isInstance": false,
+          "activityType": 0,
+          "partyPrivacy": 1,
+          "details": "💬 {menu.message}{server.message}",
+          "gameState": "👤 {custom.player_info_out} | Explorando {custom.dimension}",
+          "largeImageKey": "overworld",
+          "largeImageText": "🚀 Explorando {custom.dimension}",
+          "smallImageKey": "totalcraft",
+          "smallImageText": "⚙ Versão: {general.version} | 📦 {general.mods} mod(s)",
+          "startTimestamp": "{data.general.time}",
+          "endTimestamp": "",
+          "buttons": {
+            "0": {
+              "label": "🌐 Acesse o Site",
+              "url": "https://loja.redetotalcraft.com/"
+            },
+            "1": {
+              "label": "💜 Entre no Discord",
+              "url": "https://discord.gg/8frSM4m"
+            }
+          }
+        }
+      },
+      "the_end": {
+        "textOverride": "🌎 Mundo: {dimension.name}",
+        "iconOverride": "the_end",
+        "data": {
+          "enabled": true,
+          "useAsMain": true,
+          "isInstance": false,
+          "activityType": 0,
+          "partyPrivacy": 1,
+          "details": "💬 {menu.message}{server.message}",
+          "gameState": "👤 {custom.player_info_out} | Explorando {custom.dimension}",
+          "largeImageKey": "{dimension.icon}",
+          "largeImageText": "🚀 Explorando {custom.dimension}",
+          "smallImageKey": "totalcraft",
+          "smallImageText": "⚙ Versão: {general.version} | 📦 {general.mods} mod(s)",
+          "startTimestamp": "{data.general.time}",
+          "endTimestamp": "",
+          "buttons": {
+            "0": {
+              "label": "🌐 Acesse o Site",
+              "url": "https://loja.redetotalcraft.com/"
+            },
+            "1": {
+              "label": "💜 Entre no Discord",
+              "url": "https://discord.gg/8frSM4m"
+            }
+          }
+        }
+      },
+      "twilight_forest": {
+        "textOverride": "🌎 Mundo: {dimension.name}",
+        "iconOverride": "twilight_forest",
+        "data": {
+          "enabled": true,
+          "useAsMain": true,
+          "isInstance": false,
+          "activityType": 0,
+          "partyPrivacy": 1,
+          "details": "💬 {menu.message}{server.message}",
+          "gameState": "👤 {custom.player_info_out} | Explorando {custom.dimension}",
+          "largeImageKey": "{dimension.icon}",
+          "largeImageText": "🚀 Explorando {custom.dimension}",
+          "smallImageKey": "totalcraft",
+          "smallImageText": "⚙ Versão: {general.version} | 📦 {general.mods} mod(s)",
+          "startTimestamp": "{data.general.time}",
+          "endTimestamp": "",
+          "buttons": {
+            "0": {
+              "label": "🌐 Acesse o Site",
+              "url": "https://loja.redetotalcraft.com/"
+            },
+            "1": {
+              "label": "💜 Entre no Discord",
+              "url": "https://discord.gg/8frSM4m"
+            }
+          }
+        }
+      }
+    }
+  },
+  "serverSettings": {
+    "fallbackServerIcon": "totalcraft",
+    "fallbackServerName": "{custom.pack}",
+    "fallbackServerMotd": "&ip&",
+    "serverData": {
+      "default": {
+        "textOverride": "⚡ O mais completo servidor de Mods do Brasil!",
+        "iconOverride": "totalcraft",
+        "data": {
+          "enabled": true,
+          "useAsMain": true,
+          "isInstance": false,
+          "activityType": 0,
+          "partyPrivacy": 1,
+          "details": "🌌 {menu.message}{server.message}",
+          "gameState": "👤 {custom.player_info_out} | No mundo {custom.dimension} | {custom.players}",
+          "largeImageKey": "{dimension.icon}",
+          "largeImageText": "🚀 Explorando {custom.dimension}",
+          "smallImageKey": "totalcraft",
+          "smallImageText": "⚙ Versão: {general.version} | 📦 {general.mods} mod(s)",
+          "startTimestamp": "{data.general.time}",
+          "endTimestamp": "",
+          "buttons": {
+            "0": {
+              "label": "🌐 Acesse o Site",
+              "url": "https://loja.redetotalcraft.com/"
+            },
+            "1": {
+              "label": "💜 Entre no Discord",
+              "url": "https://discord.gg/8frSM4m"
+            }
+          }
+        }
+      }
+    },
+    "pingRateInterval": 5,
+    "pingRateUnit": "minutes"
+  },
+  "statusMessages": {
+    "mainMenuData": {
+      "textOverride": "✨ Bem-vindo à TotalCraft! Sua aventura começa AGORA! 🚀",
+      "iconOverride": "totalcraft"
+    },
+    "loadingData": {
+      "textOverride": "⏳ Carregando o Modpack... Prepare-se para a aventura! 🎮",
+      "iconOverride": "totalcraft",
+      "data": {
+        "enabled": true,
+        "useAsMain": true,
+        "isInstance": false,
+        "activityType": 0,
+        "partyPrivacy": 1,
+        "details": "💬 {menu.message}{server.message}",
+        "gameState": "👤 {custom.player_info_out}",
+        "largeImageKey": "{dimension.icon}",
+        "largeImageText": "🚀 Explorando {custom.dimension}",
+        "smallImageKey": "totalcraft",
+        "smallImageText": "⚙ Versão: {general.version} | 📦 {general.mods} mod(s)",
+        "startTimestamp": "{data.general.time}",
+        "endTimestamp": "",
+        "buttons": {
+          "0": {
+            "label": "🌐 Acesse o Site",
+            "url": "https://loja.redetotalcraft.com/"
+          },
+          "1": {
+            "label": "💜 Entre no Discord",
+            "url": "https://discord.gg/8frSM4m"
+          }
+        }
+      }
+    },
+    "lanData": {
+      "textOverride": "🎮 Jogando em Servidor Local",
+      "iconOverride": "totalcraft",
+      "data": {
+        "enabled": true,
+        "useAsMain": true,
+        "isInstance": false,
+        "activityType": 0,
+        "partyPrivacy": 1,
+        "details": "💬 {menu.message}{server.message}",
+        "gameState": "👤 {custom.player_info_out} | No mundo {custom.dimension}",
+        "largeImageKey": "{dimension.icon}",
+        "largeImageText": "🚀 Explorando {custom.dimension}",
+        "smallImageKey": "totalcraft",
+        "smallImageText": "⚙ Versão: {general.version} | 📦 {general.mods} mod(s)",
+        "startTimestamp": "{data.general.time}",
+        "endTimestamp": "",
+        "buttons": {
+          "0": {
+            "label": "🌐 Acesse o Site",
+            "url": "https://loja.redetotalcraft.com/"
+          },
+          "1": {
+            "label": "💜 Entre no Discord",
+            "url": "https://discord.gg/8frSM4m"
+          }
+        }
+      }
+    },
+    "singleplayerData": {
+      "textOverride": "🍃 Em jornada solo: a aventura é sua! ✨",
+      "iconOverride": "totalcraft",
+      "data": {
+        "enabled": true,
+        "useAsMain": true,
+        "isInstance": false,
+        "activityType": 0,
+        "partyPrivacy": 1,
+        "details": "💬 {menu.message}{server.message}",
+        "gameState": "👤 {custom.player_info_out} | No mundo {custom.dimension} | {custom.player_info_health}",
+        "largeImageKey": "{dimension.icon}",
+        "largeImageText": "🚀 Explorando {custom.dimension}",
+        "smallImageKey": "totalcraft",
+        "smallImageText": "⚙ Versão: {general.version} | 📦 {general.mods} mod(s)",
+        "startTimestamp": "{data.general.time}",
+        "endTimestamp": "",
+        "buttons": {
+          "0": {
+            "label": "🌐 Acesse o Site",
+            "url": "https://loja.redetotalcraft.com/"
+          },
+          "1": {
+            "label": "💜 Entre no Discord",
+            "url": "https://discord.gg/8frSM4m"
+          }
+        }
+      }
+    },
+    "realmData": {
+      "textOverride": "🔗 Conectado: {server.motd.raw}"
+    }
+  },
+  "advancedSettings": {
+    "enablePerGui": false,
+    "enablePerItem": true,
+    "enablePerEntity": true,
+    "formatWords": true,
+    "debugMode": false,
+    "verboseMode": false,
+    "refreshRate": 2,
+    "allowPlaceholderPreviews": true,
+    "guiSettings": {
+      "fallbackGuiIcon": "totalcraft",
+      "guiData": {
+        "default": {
+          "textOverride": "🌌 Em: {screen.name}"
+        }
+      }
+    },
+    "itemMessages": {
+      "default": "👋🏻 Segurando: {item.message.holding}"
+    },
+    "entitySettings": {
+      "fallbackEntityIcon": "totalcraft",
+      "targetData": {
+        "default": {
+          "textOverride": "🧿 Olhando: {entity.target.name}"
+        }
+      },
+      "ridingData": {
+        "default": {
+          "textOverride": "🐎 Andando: {entity.riding.name}"
+        }
+      }
+    },
+    "allowEndpointIcons": true,
+    "serverIconEndpoint": "https://api.mcsrvstat.us/icon/{server.address.short}",
+    "playerSkinEndpoint": "https://mc-heads.net/avatar/{getOrDefault(player.uuid.short, player.name)}",
+    "allowDuplicatePackets": false,
+    "maxConnectionAttempts": 10,
+    "enableClassGraph": false
+  },
+  "accessibilitySettings": {
+    "languageId": "pt_BR",
+    "stripTranslationColors": false,
+    "stripTranslationFormatting": false,
+    "stripExtraGuiElements": false,
+    "configKeyCode": 199
+  },
+  "displaySettings": {
+    "presenceData": {
+      "enabled": false,
+      "useAsMain": false,
+      "isInstance": false,
+      "activityType": 0,
+      "partyPrivacy": 1,
+      "details": "💬 {menu.message}{server.message}",
+      "gameState": "👤 {custom.player_info_out} | {custom.dimension}",
+      "largeImageKey": "{dimension.icon}",
+      "largeImageText": "🚀 Explorando {custom.dimension}",
+      "smallImageKey": "totalcraft",
+      "smallImageText": "⚙ Versão: {general.version} | 📦 {general.mods} mod(s)",
+      "startTimestamp": "{data.general.time}",
+      "endTimestamp": "",
+      "buttons": {
+        "0": {
+          "label": "🌐 Acesse o Site",
+          "url": "https://loja.redetotalcraft.com/"
+        },
+        "1": {
+          "label": "💜 Entre no Discord",
+          "url": "https://discord.gg/8frSM4m"
+        }
+      }
+    },
+    "dynamicIcons": {},
+    "dynamicVariables": {
+      "mods": "📦 {general.mods} mod(s)",
+      "players": "👥 {server.players.current} Players online",
+      "player_info_items": "💎 {item.main_hand.message}",
+      "player_info_health": "❤️ {player.health.current}/{player.health.max}",
+      "title": "🔥 TotalCraft - Servers",
+      "pack": "📦 Modpack: {pack.name}",
+      "version": "⚙ Versão: {general.version}",
+      "player_info_coordinate": "📍 X:{player.position.x} Y:{player.position.y} Z:{player.position.z}",
+      "player_info_in": "🩺 {player.info.health}",
+      "biome": "🍃 {biome.name}",
+      "player_info_out": "👤 {player.name}",
+      "world_info": "🌍 {world.name} | {world.time.format.24}h | Dia {world.time.day}",
+      "dimension": "🌌 {dimension.name}"
+    }
+  }
+}

@@ -1,0 +1,223 @@
+# Configuration file
+
+####################
+# locale
+####################
+
+locale {
+    ####################
+    # en
+    ####################
+
+    en {
+        ####################
+        # us
+        ####################
+
+        us {
+            S:item.ItemAESensorKit.name=AE Sensor Kit
+            S:item.ItemAEStorageCard.name=AE Storage Card
+            S:item.ItemColorUpgrade.name=Color Upgrade
+            S:item.ItemCounterSensorKit.name=Counter Sensor Kit
+            S:item.ItemCounterSensorLocationCard.name=Counter Sensor Location Card
+            S:item.ItemCraftingMonitorCard.name=Crafting Monitor Card
+            S:item.ItemCraftingMonitorKit.name=Crafting Monitor Kit
+            S:item.ItemEnergyArrayLocationCard.name=Energy Array Location Card
+            S:item.ItemEnergySensorKit.name=Energy Sensor Kit
+            S:item.ItemEnergySensorLocationCard.name=Energy Sensor Location Card
+            S:item.ItemInventoryScannerCard.name=Inventory Scanner Card
+            S:item.ItemInventoryScannerKit.name=Inventory Scanner Kit
+            S:item.ItemLiquidSensorKit.name=Liquid Sensor Kit
+            S:item.ItemLiquidSensorLocationCard.name=Liquid Sensor Location Card
+            S:item.ItemRangeUpgrade.name=Range Upgrade
+            S:item.ItemRemoteSensorKit.name=Remote Sensor Kit
+            S:item.ItemSensorLocationCard.name=Reactor Sensor Location Card
+            S:item.ItemTextCard.name=Text Card
+            S:item.ItemTimeCard.name=Time Card
+            S:item.ItemToolDigitalThermometer.name=Digital Thermometer
+            S:item.ItemToolThermometer.name=Thermometer
+            S:msg.nc.AverageCounterPeriod=Period: %ssec
+            S:msg.nc.EnergyCardQuantity=Cards quantity: %d
+            S:msg.nc.HowlerAlarmSound=Sound
+            S:msg.nc.HowlerAlarmSoundRange=Sound range: %s
+            S:msg.nc.InfoPanelAEItemTypes=Item Types: %s
+            S:msg.nc.InfoPanelAEOffline=AE Network: Offline
+            S:msg.nc.InfoPanelAEOnline=AE Network: Online
+            S:msg.nc.InfoPanelAEPower=Power: %s AE/t
+            S:msg.nc.InfoPanelAETotalItems=Total Items: %s
+            S:msg.nc.InfoPanelCraftingActive=Crafting
+            S:msg.nc.InfoPanelCraftingAmount=Amount
+            S:msg.nc.InfoPanelCraftingDeps=Dependencies
+            S:msg.nc.InfoPanelCraftingIdle=No Crafting Jobs
+            S:msg.nc.InfoPanelCraftingItem=Crafting
+            S:msg.nc.InfoPanelCraftingJobs=jobs
+            S:msg.nc.InfoPanelCraftingMissing=Missing
+            S:msg.nc.InfoPanelEnergy=Energy: %s
+            S:msg.nc.InfoPanelEnergyCounter=Energy: %sEU
+            S:msg.nc.InfoPanelEnergyCounterMJ=Energy: %sMJ
+            S:msg.nc.InfoPanelEnergyFree=Free: %s
+            S:msg.nc.InfoPanelEnergyFreeN=#%d Free: %s
+            S:msg.nc.InfoPanelEnergyN=#%d Energy: %s
+            S:msg.nc.InfoPanelEnergyPercentage=Fill: %s%%
+            S:msg.nc.InfoPanelEnergyPercentageN=#%d Fill: %s%%
+            S:msg.nc.InfoPanelEnergyStorage=Storage: %s
+            S:msg.nc.InfoPanelEnergyStorageN=#%d Storage: %s
+            S:msg.nc.InfoPanelHeat=T: %s
+            S:msg.nc.InfoPanelInvName=Name: %s
+            S:msg.nc.InfoPanelInvSlots=Slots: %s / %s
+            S:msg.nc.InfoPanelInvalidCard=Invalid Card
+            S:msg.nc.InfoPanelLiquidAmount=Amount: %s
+            S:msg.nc.InfoPanelLiquidCapacity=Capacity: %s
+            S:msg.nc.InfoPanelLiquidFree=Free: %s
+            S:msg.nc.InfoPanelLiquidName=Name: %s
+            S:msg.nc.InfoPanelLiquidPercentage=Fill: %s%%
+            S:msg.nc.InfoPanelMaxHeat=MaxHeat: %s
+            S:msg.nc.InfoPanelMelting=Melting: %s
+            S:msg.nc.InfoPanelMore=more...
+            S:msg.nc.InfoPanelNoTarget=Target Not Found
+            S:msg.nc.InfoPanelNotFoundN=#%d Not Found
+            S:msg.nc.InfoPanelOff=Off
+            S:msg.nc.InfoPanelOn=On
+            S:msg.nc.InfoPanelOutOfRange=Out Of Range
+            S:msg.nc.InfoPanelOutOfRangeN=#%d Out Of Range
+            S:msg.nc.InfoPanelOutput=Output: %sEU/t
+            S:msg.nc.InfoPanelOutputMJ=Output: %sMJ/t
+            S:msg.nc.InfoPanelOutputSteam=Output: %smB/t
+            S:msg.nc.InfoPanelTime=Time: %s
+            S:msg.nc.InfoPanelTimeRemaining=Remaining: %s
+            S:msg.nc.None=N/A
+            S:msg.nc.Reset=Reset
+            S:msg.nc.ScreenColor=Screen Color
+            S:msg.nc.SensorKit=Remote Sensor mounted, Sensor Location Card received
+            S:msg.nc.TextColor=Text Color
+            S:msg.nc.ThermalMonitorSave=Save setting
+            S:msg.nc.ThermalMonitorSignalAt=Signal at %s heat
+            S:msg.nc.Thermo=Hull heat: %s
+            S:msg.nc.ThermoDigital=Hull heat: %s (Water evaporate: %s / melting: %s)
+            S:msg.nc.cbInfoPanelAEItemTypes=Item Types
+            S:msg.nc.cbInfoPanelAENetworkStatus=Network Status
+            S:msg.nc.cbInfoPanelAEPowerUsage=Power Usage
+            S:msg.nc.cbInfoPanelAETotalItems=Total Items
+            S:msg.nc.cbInfoPanelCraftingCurrentJob=Current Job
+            S:msg.nc.cbInfoPanelCraftingDeps=Dependencies
+            S:msg.nc.cbInfoPanelCraftingMissing=Missing Items
+            S:msg.nc.cbInfoPanelCraftingProgress=Job Amount
+            S:msg.nc.cbInfoPanelCraftingStatus=Crafting Status
+            S:msg.nc.cbInfoPanelEnergyCurrent=Energy
+            S:msg.nc.cbInfoPanelEnergyEach=Each card info
+            S:msg.nc.cbInfoPanelEnergyFree=Free
+            S:msg.nc.cbInfoPanelEnergyPercentage=Fill percentage
+            S:msg.nc.cbInfoPanelEnergyStorage=Storage
+            S:msg.nc.cbInfoPanelEnergyTotal=Summary
+            S:msg.nc.cbInfoPanelHeat=Heat level
+            S:msg.nc.cbInfoPanelInvName=Inventory Name
+            S:msg.nc.cbInfoPanelInvSlots=Slots Used
+            S:msg.nc.cbInfoPanelLiquidAmount=Amount
+            S:msg.nc.cbInfoPanelLiquidCapacity=Capacity
+            S:msg.nc.cbInfoPanelLiquidFree=Free
+            S:msg.nc.cbInfoPanelLiquidName=Liquid name
+            S:msg.nc.cbInfoPanelLiquidPercentage=Fill percentage
+            S:msg.nc.cbInfoPanelMaxHeat=Max heat
+            S:msg.nc.cbInfoPanelMelting=Melting temp
+            S:msg.nc.cbInfoPanelOnOff=On/Off status
+            S:msg.nc.cbInfoPanelOutput=Output (EU/t)
+            S:msg.nc.cbInfoPanelTimeRemaining=Time to cycle end
+            S:tile.blockAdvancedInfoPanel.name=Advanced Information Panel
+            S:tile.blockAdvancedInfoPanelExtender.name=Advanced Panel Extender
+            S:tile.blockAverageCounter.name=Average Counter
+            S:tile.blockEnergyCounter.name=Energy Counter
+            S:tile.blockHowlerAlarm.name=Howler Alarm
+            S:tile.blockIndustrialAlarm.name=Industrial Alarm
+            S:tile.blockInfoPanel.name=Industrial Information Panel
+            S:tile.blockInfoPanelExtender.name=Information Panel Extender
+            S:tile.blockRangeTrigger.name=Range Trigger
+            S:tile.blockRemoteThermo.name=Remote Thermal Monitor
+            S:tile.blockThermalMonitor.name=Thermal Monitor
+        }
+
+    }
+
+    ####################
+    # pt
+    ####################
+
+    pt {
+        ####################
+        # br
+        ####################
+
+        br {
+            S:item.ItemAESensorKit.name=Kit Sensor AE
+            S:item.ItemAEStorageCard.name=Cartão de Armazenamento AE
+            S:item.ItemColorUpgrade.name=Upgrade de Cor
+            S:item.ItemCounterSensorKit.name=Kit Sensor Contador
+            S:item.ItemCounterSensorLocationCard.name=Cartão Sensor Contador
+            S:item.ItemCraftingMonitorCard.name=Cartão Monitor de Crafting
+            S:item.ItemCraftingMonitorKit.name=Kit Monitor de Crafting
+            S:item.ItemEnergyArrayLocationCard.name=Cartão Array de Energia
+            S:item.ItemEnergySensorKit.name=Kit Sensor de Energia
+            S:item.ItemEnergySensorLocationCard.name=Cartão Sensor de Energia
+            S:item.ItemInventoryScannerCard.name=Cartão Scanner de Inventário
+            S:item.ItemInventoryScannerKit.name=Kit Scanner de Inventário
+            S:item.ItemLiquidSensorKit.name=Kit Sensor de Líquido
+            S:item.ItemLiquidSensorLocationCard.name=Cartão Sensor de Líquido
+            S:item.ItemRangeUpgrade.name=Upgrade de Alcance
+            S:item.ItemRemoteSensorKit.name=Kit Sensor Remoto
+            S:item.ItemSensorLocationCard.name=Cartão Sensor de Reator
+            S:item.ItemTextCard.name=Cartão de Texto
+            S:item.ItemTimeCard.name=Cartão de Tempo
+            S:item.ItemToolDigitalThermometer.name=Termômetro Digital
+            S:item.ItemToolThermometer.name=Termômetro
+            S:msg.nc.InfoPanelAEItemTypes=Tipos de Itens: %s
+            S:msg.nc.InfoPanelAEOffline=Rede AE: Offline
+            S:msg.nc.InfoPanelAEOnline=Rede AE: Online
+            S:msg.nc.InfoPanelAEPower=Energia: %s AE/t
+            S:msg.nc.InfoPanelAETotalItems=Total de Itens: %s
+            S:msg.nc.InfoPanelCraftingActive=Craftando
+            S:msg.nc.InfoPanelCraftingAmount=Quantidade
+            S:msg.nc.InfoPanelCraftingDeps=Dependências
+            S:msg.nc.InfoPanelCraftingIdle=Sem Jobs de Crafting
+            S:msg.nc.InfoPanelCraftingItem=Craftando
+            S:msg.nc.InfoPanelCraftingJobs=jobs
+            S:msg.nc.InfoPanelCraftingMissing=Faltando
+            S:msg.nc.InfoPanelInvName=Nome: %s
+            S:msg.nc.InfoPanelInvSlots=Slots: %s / %s
+            S:msg.nc.InfoPanelInvalidCard=Cartão Inválido
+            S:msg.nc.InfoPanelMore=mais...
+            S:msg.nc.InfoPanelNoTarget=Alvo Não Encontrado
+            S:msg.nc.InfoPanelOff=Desligado
+            S:msg.nc.InfoPanelOn=Ligado
+            S:msg.nc.InfoPanelOutOfRange=Fora de Alcance
+            S:msg.nc.None=N/D
+            S:msg.nc.ScreenColor=Cor da Tela
+            S:msg.nc.SensorKit=Sensor Remoto montado, Cartão de Localização recebido
+            S:msg.nc.TextColor=Cor do Texto
+            S:msg.nc.cbInfoPanelAEItemTypes=Tipos de Itens
+            S:msg.nc.cbInfoPanelAENetworkStatus=Status da Rede
+            S:msg.nc.cbInfoPanelAEPowerUsage=Uso de Energia
+            S:msg.nc.cbInfoPanelAETotalItems=Total de Itens
+            S:msg.nc.cbInfoPanelCraftingCurrentJob=Job Atual
+            S:msg.nc.cbInfoPanelCraftingDeps=Dependências
+            S:msg.nc.cbInfoPanelCraftingMissing=Itens Faltando
+            S:msg.nc.cbInfoPanelCraftingProgress=Quantidade
+            S:msg.nc.cbInfoPanelCraftingStatus=Status de Crafting
+            S:msg.nc.cbInfoPanelInvName=Nome do Inventário
+            S:msg.nc.cbInfoPanelInvSlots=Slots Usados
+            S:tile.blockAdvancedInfoPanel.name=Painel de Informações Avançado
+            S:tile.blockAdvancedInfoPanelExtender.name=Extensor de Painel Avançado
+            S:tile.blockAverageCounter.name=Contador de Média
+            S:tile.blockEnergyCounter.name=Contador de Energia
+            S:tile.blockHowlerAlarm.name=Alarme Sirene
+            S:tile.blockIndustrialAlarm.name=Alarme Industrial
+            S:tile.blockInfoPanel.name=Painel de Informações Industrial
+            S:tile.blockInfoPanelExtender.name=Extensor de Painel de Informações
+            S:tile.blockRangeTrigger.name=Gatilho de Alcance
+            S:tile.blockRemoteThermo.name=Monitor Térmico Remoto
+            S:tile.blockThermalMonitor.name=Monitor Térmico
+        }
+
+    }
+
+}
+
+

@@ -1,0 +1,2 @@
+spawn:0:288.1891606920246:75.52889213792369:-366.36259530093156:{fabulous:⋄⊶⋄⊷⋄⊶⋄⊷⋄⊶⋄⊷⋄⊶⋄⊷⋄⊶⋄⊷⋄⊶⋄⊷⋄⊶⋄⊷⋄}|&6&lBem vindo, {fabulous:{player_name}}|{fabulous:Use /comandos para informações básicas}|{fabulous:Use /sair para sair do spawn}|{fabulous:Use /randomtp list para ver os locais aleatórios}|{empty}|{fabulous:Players online ⇨ {online_count}}|{fabulous:⋄⊶⋄⊷⋄⊶⋄⊷⋄⊶⋄⊷⋄⊶⋄⊷⋄⊶⋄⊷⋄⊶⋄⊷⋄⊶⋄⊷⋄}
+imagem:0:291.18826509235566:75.5:-381.47637865119304:teste|{online_count}|{online_max}|img:totalcraft.png:512:64

@@ -1,0 +1,110 @@
+# Configuration file
+
+####################
+# locale
+####################
+
+locale {
+    ####################
+    # en
+    ####################
+
+    en {
+        ####################
+        # us
+        ####################
+
+        us {
+            S:item.ItemColorUpgrade.name=Atualização de cor
+            S:item.ItemCounterSensorKit.name=Kit Sensor Contador
+            S:item.ItemCounterSensorLocationCard.name=Cartão de localização do sensor do contador
+            S:item.ItemEnergyArrayLocationCard.name=Cartão de localização de matriz de energia
+            S:item.ItemEnergySensorKit.name=Kit Sensor de Energia
+            S:item.ItemEnergySensorLocationCard.name=Cartão de localização do sensor de energia
+            S:item.ItemLiquidSensorKit.name=Kit Sensor de Líquido
+            S:item.ItemLiquidSensorLocationCard.name=Cartão de localização do sensor de líquido
+            S:item.ItemRangeUpgrade.name=Atualização de alcance
+            S:item.ItemRemoteSensorKit.name=Kit Sensor Remoto
+            S:item.ItemSensorLocationCard.name=Cartão de localização do sensor do reator
+            S:item.ItemTextCard.name=Cartão de Texto
+            S:item.ItemTimeCard.name=Cartão de tempo
+            S:item.ItemToolDigitalThermometer.name=Termômetro digital
+            S:item.ItemToolThermometer.name=Thermometer
+            S:msg.nc.AverageCounterPeriod=Período: %ssec
+            S:msg.nc.EnergyCardQuantity=Quantidade de cartões: %d
+            S:msg.nc.HowlerAlarmSound=Som
+            S:msg.nc.HowlerAlarmSoundRange=Distancia de som: %s
+            S:msg.nc.InfoPanelEnergy=Energia: %s
+            S:msg.nc.InfoPanelEnergyCounter=Energia: %sEU
+            S:msg.nc.InfoPanelEnergyCounterMJ=Energia: %sMJ
+            S:msg.nc.InfoPanelEnergyFree=Free: %s
+            S:msg.nc.InfoPanelEnergyFreeN=#%d Free: %s
+            S:msg.nc.InfoPanelEnergyN=#%d Energia: %s
+            S:msg.nc.InfoPanelEnergyPercentage=Preenchido: %s%%
+            S:msg.nc.InfoPanelEnergyPercentageN=#%d Preenchido: %s%%
+            S:msg.nc.InfoPanelEnergyStorage=Armazenado: %s
+            S:msg.nc.InfoPanelEnergyStorageN=#%d Armazenado: %s
+            S:msg.nc.InfoPanelHeat=Temperatura: %s
+            S:msg.nc.InfoPanelInvalidCard=Invalid Card
+            S:msg.nc.InfoPanelLiquidAmount=Quantidade: %s
+            S:msg.nc.InfoPanelLiquidCapacity=Capacidade: %s
+            S:msg.nc.InfoPanelLiquidFree=Livre: %s
+            S:msg.nc.InfoPanelLiquidName=Nome: %s
+            S:msg.nc.InfoPanelLiquidPercentage=Preenchido: %s%%
+            S:msg.nc.InfoPanelMaxHeat=Calor Máximo: %s
+            S:msg.nc.InfoPanelMelting=Derretetimento em: %s
+            S:msg.nc.InfoPanelNoTarget=Local não encontrado
+            S:msg.nc.InfoPanelNotFoundN=#%d Não encontrado
+            S:msg.nc.InfoPanelOff=Off
+            S:msg.nc.InfoPanelOn=On
+            S:msg.nc.InfoPanelOutOfRange=Fora de alcance
+            S:msg.nc.InfoPanelOutOfRangeN=#%d Fora de alcance
+            S:msg.nc.InfoPanelOutput=Saída: %sEU/t
+            S:msg.nc.InfoPanelOutputMJ=Saída: %sMJ/t
+            S:msg.nc.InfoPanelOutputSteam=Saída: %smB/t
+            S:msg.nc.InfoPanelTime=Tempo: %s
+            S:msg.nc.InfoPanelTimeRemaining=Tempo Restante: %s
+            S:msg.nc.None=N/A
+            S:msg.nc.Reset=Redefinir
+            S:msg.nc.ScreenColor=Cor da tela
+            S:msg.nc.SensorKit=Sensor remoto montado, cartão de localização do sensor recebido
+            S:msg.nc.TextColor=Cor de Texto
+            S:msg.nc.ThermalMonitorSave=Salvar configuração
+            S:msg.nc.ThermalMonitorSignalAt=Sinal em %s heat
+            S:msg.nc.Thermo=Calor do casco: %s
+            S:msg.nc.ThermoDigital=Calor do casco: %s (Water evaporate: %s / Derretetimento: %s)
+            S:msg.nc.cbInfoPanelEnergyCurrent=Energia
+            S:msg.nc.cbInfoPanelEnergyEach=Cada informação do cartão
+            S:msg.nc.cbInfoPanelEnergyFree=Livre
+            S:msg.nc.cbInfoPanelEnergyPercentage=Porcentagem de preenchimento
+            S:msg.nc.cbInfoPanelEnergyStorage=Armazenamento
+            S:msg.nc.cbInfoPanelEnergyTotal=Summary
+            S:msg.nc.cbInfoPanelHeat=Nível de calor
+            S:msg.nc.cbInfoPanelLiquidAmount=Quantidade
+            S:msg.nc.cbInfoPanelLiquidCapacity=Capacidade
+            S:msg.nc.cbInfoPanelLiquidFree=Livre
+            S:msg.nc.cbInfoPanelLiquidName=Nome do líquido
+            S:msg.nc.cbInfoPanelLiquidPercentage=Porcentagem de preenchimento
+            S:msg.nc.cbInfoPanelMaxHeat=Calor máximo
+            S:msg.nc.cbInfoPanelMelting=Temperatura de derretimento
+            S:msg.nc.cbInfoPanelOnOff=On/Off status
+            S:msg.nc.cbInfoPanelOutput=Saída (EU/t)
+            S:msg.nc.cbInfoPanelTimeRemaining=Tempo para o fim do ciclo
+            S:tile.blockAdvancedInfoPanel.name=Painel de Informação Avançada
+            S:tile.blockAdvancedInfoPanelExtender.name=Extensor de painel avançado
+            S:tile.blockAverageCounter.name=Contador Médio
+            S:tile.blockEnergyCounter.name=Contador de energia
+            S:tile.blockHowlerAlarm.name=Alarme de Howler
+            S:tile.blockIndustrialAlarm.name=Alarme Industrial
+            S:tile.blockInfoPanel.name=Painel de Informações Industriais
+            S:tile.blockInfoPanelExtender.name=Extensor de painel de informações
+            S:tile.blockRangeTrigger.name=Alcance do acionador
+            S:tile.blockRemoteThermo.name=Monitor Térmico Remoto
+            S:tile.blockThermalMonitor.name=Monitor Térmico
+        }
+
+    }
+
+}
+
+

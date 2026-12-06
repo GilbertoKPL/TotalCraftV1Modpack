@@ -1,0 +1,45 @@
+key.attack:-100
+key.use:-99
+key.forward:17
+key.left:30
+key.back:31
+key.right:32
+key.jump:57
+key.sneak:42
+key.drop:16
+key.inventory:18
+key.chat:20
+key.playerlist:15
+key.pickItem:-98
+Zoom:41
+key.command:53
+key.tarmor:24
+Quest Log:38
+ALT Key:43
+Boost Key:29
+Mode Switch Key:50
+Side Inventory Key:46
+Gravi Fly Key:33
+Toggle IFP View:64
+IC2CA Upgrades Key:77
+Open MPS Keybind GUI:37
+Go Down (MPS Flight Control):44
+Cycle Tool Backward (MPS):-1
+Cycle Tool Forward (MPS):-1
+Zoom (MPS):21
+Cosmetic (MPS):43
+key.ctrlsprint.sprint:29
+key.backpack.openBackpack:48
+Reposition Mob Portrait:51
+Gammabright:34
+Brighten:205
+Darken:203
+Reset Gamma:208
+key.matmos:65
+key.schematic.load:181
+key.schematic.save:55
+key.schematic.control:74
+key.wailaconfig:82
+key.wailadisplay:79
+Speak:47
+Gliby's Options Menu:52

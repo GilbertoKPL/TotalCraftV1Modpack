@@ -1,0 +1,127 @@
+music:0.0
+sound:0.0
+invertYMouse:false
+mouseSensitivity:0.5
+fov:0.0
+gamma:15.0
+viewDistance:1
+guiScale:2
+particles:0
+bobView:false
+anaglyph3d:false
+advancedOpengl:false
+fpsLimit:0
+difficulty:3
+fancyGraphics:true
+ao:0
+clouds:true
+skin:TotalCraft- Faithful-Custom.zip
+lastServer:78.108.218.53
+lang:en_US
+chatVisibility:0
+chatColors:true
+chatLinks:true
+chatLinksPrompt:true
+chatOpacity:1.0
+serverTextures:true
+snooperEnabled:true
+fullscreen:false
+enableVsync:false
+hideServerAddress:false
+advancedItemTooltips:false
+pauseOnLostFocus:false
+showCape:true
+touchscreen:false
+overrideWidth:0
+overrideHeight:0
+heldItemTooltips:false
+chatHeightFocused:1.0
+chatHeightUnfocused:1.0
+chatScale:1.0
+chatWidth:1.0
+key_key.attack:-100:0
+key_key.use:-99:0
+key_key.forward:17:0
+key_key.left:30:0
+key_key.back:31:0
+key_key.right:32:0
+key_key.jump:57:0
+key_Sprint:29:0
+key_key.sneak:42:0
+key_key.drop:16:0
+key_key.inventory:18:0
+key_key.chat:20:0
+key_key.playerlist:15:0
+key_key.pickItem:-98:0
+key_Zoom:41:0
+key_Hotbar 1:2:0
+key_Hotbar 2:3:0
+key_Hotbar 3:4:0
+key_Hotbar 4:5:0
+key_Hotbar 5:6:0
+key_Hotbar 6:7:0
+key_Hotbar 7:8:0
+key_Hotbar 8:9:0
+key_Hotbar 9:10:0
+key_key.command:53:0
+key_key.craftpresence.config_keycode.name:199:0
+key_key.tarmor:24:0
+key_Quest Log:38:0
+key_key.portalgun.zoom:156:0
+key_key.portalgun.reset:19:0
+key_key.portalgun.grab:78:0
+key_key.portalgun.channelNext:13:0
+key_key.portalgun.channelPrev:12:0
+key_ALT Key:43:0
+key_Boost Key:29:0
+key_Mode Switch Key:50:0
+key_Side Inventory Key:72:0
+key_Gravi Fly Key:33:0
+key_key.CastingMode:46:0
+key_key.SpellBookNext:45:0
+key_key.SpellBookPrev:201:0
+key_key.BetaParticles:62:0
+key_key.ToggleManaDisplay:68:0
+key_key.ActivateAffinityAbility:88:0
+key_cos.key.openCosArmorInventory:211:0
+key_IC2CA Upgrades Key:77:0
+key_waila.keybind.wailaconfig:82:0
+key_waila.keybind.wailadisplay:79:0
+key_waila.keybind.liquid:80:0
+key_waila.keybind.recipe:81:0
+key_waila.keybind.usage:75:0
+key_waila.keybind.showadvanced:76:0
+key_key.extractRecipe:197:0
+key_Open MPS Keybind GUI:209:0
+key_Go Down (MPS Flight Control):44:0
+key_Cycle Tool Backward (MPS):58:0
+key_Cycle Tool Forward (MPS):40:0
+key_Zoom (MPS):21:0
+key_Cosmetic (MPS):39:0
+key_Reposition Mob Portrait:51:0
+key_Gammabright:34:0
+key_Brighten:205:0
+key_Darken:203:0
+key_key.matmos:65:0
+key_key.schematic.load:181:0
+key_key.schematic.save:55:0
+key_key.schematic.control:74:0
+key_key.signlink.opengui:25:0
+key_keybind.baublesinventory:23:0
+key_key.omegaArmour:14:0
+key_key.holdingNext:27:0
+key_key.holdingPrevious:26:0
+key_Speak:47:0
+key_Gliby's Options Menu:52:0
+key_Cost Calculator:70:0
+key_[GC] Galaxy Map:71:0
+key_[GC] Open Spaceship Inventory:83:0
+key_[GC] Toggle Sensor Goggles Mode:37:0
+key_[GC] Vehicle Forward Key:17:0
+key_[GC] Vehicle Backward Key:31:0
+key_[GC] Vehicle Left Key:30:0
+key_[GC] Vehicle Right Key:32:0
+key_[GC] Vehicle Up Key:57:0
+key_[GC] Vehicle Down Key:42:0
+key_Aether Inventory:210:0
+key_key.quickthirdperson:64:0

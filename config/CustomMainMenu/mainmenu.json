@@ -1,0 +1,311 @@
+{
+    "buttons": {
+        "singleplayer": {
+            "text": "menu.singleplayer",
+            "posX": 22,
+            "posY": -52,
+            "width": 132,
+            "height": 22,
+            "alignment": "left_center",
+            "texture": "/mods/TotalCraftCustomMenu/textures/gui/buttons.png",
+            "sheetScale": 4,
+            "sheetPad": 4,
+            "imageHeight": 30,
+            "imageOffsetY": 0,
+            "textAlign": "left",
+            "textPadding": 14,
+            "hoverSlide": 3,
+            "hoverFadeMs": 140,
+            "normalTextColor": 12576498,
+            "hoverTextColor": 16777215,
+            "action": {
+                "type": "openGui",
+                "gui": "singleplayer"
+            }
+        },
+        "multiplayer": {
+            "text": "menu.multiplayer",
+            "posX": 22,
+            "posY": -27,
+            "width": 132,
+            "height": 22,
+            "alignment": "left_center",
+            "texture": "/mods/TotalCraftCustomMenu/textures/gui/buttons.png",
+            "sheetScale": 4,
+            "sheetPad": 4,
+            "imageHeight": 30,
+            "imageOffsetY": 0,
+            "textAlign": "left",
+            "textPadding": 14,
+            "hoverSlide": 3,
+            "hoverFadeMs": 140,
+            "normalTextColor": 12576498,
+            "hoverTextColor": 16777215,
+            "action": {
+                "type": "openGui",
+                "gui": "multiplayer"
+            }
+        },
+        "mods": {
+            "text": "Mods",
+            "posX": 22,
+            "posY": 0,
+            "width": 132,
+            "height": 22,
+            "alignment": "left_center",
+            "texture": "/mods/TotalCraftCustomMenu/textures/gui/buttons.png",
+            "sheetScale": 4,
+            "sheetPad": 4,
+            "imageHeight": 30,
+            "imageOffsetY": 0,
+            "textAlign": "left",
+            "textPadding": 14,
+            "hoverSlide": 3,
+            "hoverFadeMs": 140,
+            "normalTextColor": 12576498,
+            "hoverTextColor": 16777215,
+            "action": {
+                "type": "openGui",
+                "gui": "mods"
+            }
+        },
+        "options": {
+            "text": "menu.options",
+            "posX": 22,
+            "posY": 25,
+            "width": 132,
+            "height": 22,
+            "alignment": "left_center",
+            "texture": "/mods/TotalCraftCustomMenu/textures/gui/buttons.png",
+            "sheetScale": 4,
+            "sheetPad": 4,
+            "imageHeight": 30,
+            "imageOffsetY": 0,
+            "textAlign": "left",
+            "textPadding": 14,
+            "hoverSlide": 3,
+            "hoverFadeMs": 140,
+            "normalTextColor": 12576498,
+            "hoverTextColor": 16777215,
+            "action": {
+                "type": "openGui",
+                "gui": "options"
+            }
+        },
+        "aether": {
+            "text": "Aether II",
+            "requiresMod": "MainMenuAPI",
+            "posX": 22,
+            "posY": 50,
+            "width": 132,
+            "height": 22,
+            "alignment": "left_center",
+            "texture": "/mods/TotalCraftCustomMenu/textures/gui/buttons.png",
+            "sheetScale": 4,
+            "sheetPad": 4,
+            "imageHeight": 30,
+            "imageOffsetY": 60,
+            "textAlign": "left",
+            "textPadding": 14,
+            "hoverSlide": 3,
+            "hoverFadeMs": 140,
+            "normalTextColor": 16048040,
+            "hoverTextColor": 16773580,
+            "action": {
+                "type": "openGui",
+                "gui": "menuapi.Aether II"
+            }
+        },
+        "discord": {
+            "text": "Discord",
+            "moveIfModLoaded": {
+                "mod": "MainMenuAPI",
+                "posY": 79
+            },
+            "posX": 22,
+            "posY": 54,
+            "width": 64,
+            "height": 20,
+            "alignment": "left_center",
+            "texture": "/mods/TotalCraftCustomMenu/textures/gui/buttons.png",
+            "sheetScale": 4,
+            "sheetPad": 4,
+            "imageHeight": 28,
+            "imageOffsetY": 120,
+            "textAlign": "left",
+            "textPadding": 9,
+            "hoverSlide": 3,
+            "hoverFadeMs": 140,
+            "normalTextColor": 13225727,
+            "hoverTextColor": 16777215,
+            "action": {
+                "type": "openLink",
+                "link": "https://discord.gg/mqdWvbw"
+            }
+        },
+        "quit": {
+            "text": "Sair",
+            "moveIfModLoaded": {
+                "mod": "MainMenuAPI",
+                "posY": 79
+            },
+            "posX": 90,
+            "posY": 54,
+            "width": 64,
+            "height": 20,
+            "alignment": "left_center",
+            "texture": "/mods/TotalCraftCustomMenu/textures/gui/buttons.png",
+            "sheetScale": 4,
+            "sheetPad": 4,
+            "imageHeight": 28,
+            "imageOffsetY": 176,
+            "textAlign": "left",
+            "textPadding": 9,
+            "hoverSlide": 3,
+            "hoverFadeMs": 140,
+            "normalTextColor": 16763342,
+            "hoverTextColor": 16777215,
+            "action": {
+                "type": "quit"
+            }
+        }
+    },
+    "images": {
+        "sombra": {
+            "image": "/mods/TotalCraftCustomMenu/textures/gui/shade.png",
+            "posX": 0,
+            "posY": 0,
+            "width": 270,
+            "height": 2000,
+            "alignment": "top_left",
+            "smooth": true
+        },
+        "sombra_rodape": {
+            "image": "/mods/TotalCraftCustomMenu/textures/gui/shade_bottom.png",
+            "posX": 0,
+            "posY": -100,
+            "width": 3000,
+            "height": 100,
+            "alignment": "bottom_left",
+            "smooth": true
+        },
+        "linha": {
+            "image": "/mods/TotalCraftCustomMenu/textures/gui/line.png",
+            "posX": 12,
+            "posY": -100,
+            "width": 3,
+            "height": 200,
+            "alignment": "left_center",
+            "smooth": true
+        },
+        "marca": {
+            "image": "/mods/TotalCraftCustomMenu/textures/gui/logo.png",
+            "posX": 14,
+            "posY": -108,
+            "width": 148,
+            "height": 56,
+            "alignment": "left_center",
+            "smooth": true
+        }
+    },
+    "texts": {
+        "info": {
+            "text": "\u00a7bServidor \u00a7r#serverstatus:aedf1.redetotalcraft.com#\n\u00a7bModpack \u00a7fv#packversion# \u00a73| \u00a7bMods \u00a7f#modsloaded#\n\u00a7bJogador \u00a7f#username# \u00a73| \u00a7bRAM \u00a7f#ramused#\u00a7b/\u00a7f#rammax# GB\n\u00a7bMinecraft #mcversion# \u00a73| \u00a7bForge #forgeversion#",
+            "posX": -10,
+            "posY": -44,
+            "color": 16777215,
+            "alignment": "bottom_right",
+            "textAlign": "right"
+        }
+    },
+    "other": {
+        "splash-text": {
+            "posX": 93,
+            "posY": 61,
+            "color": 16776960,
+            "alignment": "top_center"
+        },
+        "background": {
+            "image": "/mods/TotalCraftCustomMenu/textures/title/Fundo.png",
+            "mode": "STRETCH",
+            "slideshow": {
+                "displayDuration": 100,
+                "fadeDuration": 20,
+                "shuffle": true,
+                "images": [
+                    "/mods/TotalCraftCustomMenu/textures/title/Fundo.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/Fundo1.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/Fundo2.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/Fundo3.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/Fundo4.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/Fundo5.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/Fundo6.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/Fundo7.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/Fundo8.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/Fundo9.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/Fundo10.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/totalcraft-08-xenara-favo.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/totalcraft-10-xenara-pantano.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/totalcraft-12-marte-tempestade.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/totalcraft-14-venus-relampagos.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/totalcraft-16-europa-geiseres.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/totalcraft-18-asteroides-mineracao.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/totalcraft-20-estacao-hidroponia.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/totalcraft-22-foguete-decolagem.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/totalcraft-24-twilight-minoshroom.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/totalcraft-26-twilight-cavaleiros.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/totalcraft-28-twilight-yeti.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/totalcraft-30-aether-ilhas.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/totalcraft-32-aether-tempestade.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/totalcraft-34-ars-guardiao.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/totalcraft-36-thaumcraft-taint.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/totalcraft-38-ae-sala-servidores.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/totalcraft-40-ic2-reator.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/totalcraft-42-ic2-eolicas.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/totalcraft-44-end-portal.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/totalcraft-46-portal-dimensional.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/totalcraft-48-cidade-futura.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/totalcraft-50-observatorio-planetario.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/totalcraft-52-tempestade-dimensional.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/totalcraft-menu-01-galacticraft-orbita.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/totalcraft-menu-02-aether.png",
+                    "/mods/TotalCraftCustomMenu/textures/title/totalcraft-menu-03-twilight-lich.png"
+                ]
+            }
+        },
+        "birthdays": [
+            {
+                "date": "07-04",
+                "text": "Feliz Aniversario Ythan!"
+            },
+            {
+                "date": "06-19",
+                "text": "Feliz Aniversario RataoGTI!"
+            },
+            {
+                "date": "05-06",
+                "text": "Feliz Aniversario Gilberto"
+            },
+            {
+                "date": "05-02",
+                "text": "Feliz Aniversario PlayerSoled"
+            },
+            {
+                "date": "11-16",
+                "text": "Feliz Aniversario 4Cheedar"
+            },
+            {
+                "date": "12-24",
+                "text": "Feliz Natal Familia TotalCraft!"
+            },
+            {
+                "date": "01-01",
+                "text": "Feliz Ano Novo Familia TotalCraft!"
+            },
+            {
+                "date": "07-19",
+                "text": "Aniversario TotalCraft A Era Do Futuro 1"
+            }
+        ]
+    }
+}
